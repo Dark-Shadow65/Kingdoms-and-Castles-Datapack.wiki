@@ -3,9 +3,10 @@ This datapack adds a skill system to encourage players to specialize in a single
 ## Melee Weapon Skills:
 ### Axe Skill:
 * Gain more attack speed and power for axes.
+* Scales relatively slowly, effects won't be very noticable until high levels unless compounded with weapon bonuses.
 ### Swordsmanship Skill:
 * Gain more attack speed and power for swords.
-
+* Scales relatively slowly, effects won't be very noticable until high levels unless compounded with weapon bonuses.
 ## Archery Skill:
 * Players skill affects bow accuracy.
 * Replaces the default bow with two new bow types, Longbow and Shortbow:\
@@ -23,10 +24,13 @@ This datapack adds a skill system to encourage players to specialize in a single
 ## Harvesting Skills:
 ### Woodcutting Skill:
 * Increases the axes block break speed
+* Scales relatively slowly, effects won't be very noticable until high levels unless compounded with tool bonuses.
 ### Mining Skill:
 * Increases the pickaxes block break speed
+* Scales relatively slowly, effects won't be very noticable until high levels unless compounded with tool bonuses.
 ### Farming Skill:
 * Gain a chance to get more yield from certain crops
+* This chance can go above 100% at high levels, if so, it will subtract 100% from the chance and roll again until the chance is less than 0. I.e a player with a 150% chance breaks a crop plant, first it gives them +1 crop, then it rolls for the 50% chance for a second bonus.
 
 ## Crafting Skills:
 ### Blacksmithing Skill:
