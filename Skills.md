@@ -40,9 +40,9 @@ This datapack adds a skill system to encourage players to specialize in a single
 * Adds a tool sharpness mechanic, where if tools aren't maintained they will not function properly.
 * Disables diamond and netherite armor, weapons and tools.
 * Adds new weapon types that are somewhat accurate to their realworld equivalent.\
- => Messer, a small single handed sword that can be swung quickly. This one is intended to be a peasants 'sword', mostly for personal protection.
- => Kriegmesser, a medium sized sword that can be held in one or two hands, swings faster when held in two. This sword is intended for medium skill swordsmen.
- => Longsword, a sword that while can be held in one hand, swings much faster when held in two. Like in real life, the longsword is intended for those who specialize in combat. It may seem a bit overpowered, this is intended, a longsword in compentent hands is very powerful, it would be very hard to beat a soldier with a longsword with one of the other swords due to things like leverage and blade presence.
+ => Messer, a small single handed sword that can be swung quickly. This one is intended to be a peasants 'sword', mostly for personal protection.\
+ => Kriegmesser, a medium sized sword that can be held in one or two hands, swings faster when held in two. This sword is intended for medium skill swordsmen.\
+ => Longsword, a sword that while can be held in one hand, swings much faster when held in two. Like in real life, the longsword is intended for those who specialize in combat. It may seem a bit overpowered, this is intended, a longsword in compentent hands is very powerful, it would be very hard to beat a soldier with a longsword with one of the other swords due to things like leverage and blade presence.\
  => Warhammer, works similar to an axe, can break shield guards, but is very heavy. This actually is an axe in the background, and scales with the axe skill. This one is intended to break armor, and deals a lot of damage, the slow attack is in part to balance it, but also the wide angle blows required to punch through armor would take time to wind up.
 ### Culinary Skill:
 * Adds a millstone to process wheat into oats or flour. This isn't very realisitic, but this was preferable to adding a whole new crop. Maybe this will be updated later, but for now wheat makes both flour and oats.
