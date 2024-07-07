@@ -9,11 +9,11 @@ This datapack adds a skill system to encourage players to specialize in a single
 
 ## Archery Skill:
  => Players skill affects bow accuracy.
-#Replaces the default bow with two new bow types, Longbow and Shortbow:
- - Shortbow: Low arrow velocity. Higher accuracy floor but doesn't scale as well as the Longbow with the player's level.
- - Longbow: High arrow velocity. Suffers from very low accuracy when the user is low level.
-* Arrows now can deflect off of iron armor.
- - Chance depends on the amount of iron armor worn.
+### Replaces the default bow with two new bow types, Longbow and Shortbow:
+ => Shortbow: Low arrow velocity. Higher accuracy floor but doesn't scale as well as the Longbow with the player's level.
+ => Longbow: High arrow velocity. Suffers from very low accuracy when the user is low level.
+## Arrows now can deflect off of iron armor.
+ => Chance depends on the amount of iron armor worn.
 * 5 new arrow types:
  - Bodkin Point: Medium damage, but can pierce iron armor.
  - Broadhead: High Damage, but costly.
