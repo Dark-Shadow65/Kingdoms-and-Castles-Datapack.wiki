@@ -13,6 +13,6 @@ This datapack adds a skill system to encourage players to specialize in a single
  - 5 new arrow types:
   = Bodkin Point: Medium damage, but can pierce iron armor.
   = Broadhead: High Damage, but costly.
-  = Cloth: Is light on fire when shot, a replacement for the flame enchantment
+  = Cloth: Is lit on fire when shot, a replacement for the flame enchantment
   = Flint: Low damage, but fairly cheap
   = Wooden: Very low damage, but very cheap
