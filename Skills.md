@@ -19,15 +19,15 @@ This datapack adds a skill system to encourage players to specialize in a single
  => Broadhead: High Damage, but costly.\
  => Cloth: Is lit on fire when shot, a replacement for the flame enchantment.\
  => Flint: Low damage, but fairly cheap.\
- => Wooden: Very low damage, but very cheap.\
+ => Wooden: Very low damage, but very cheap.
 
-* 3 Harvesting Skills:
- - Woodcutting Skill:
-  -> Increases the axes block break speed
- - Mining Skill:
-  -> Increases the pickaxes block break speed
- - Farming Skill:
-  -> Gain a chance to get more yield from certain crops
+## Harvesting Skills:
+### Woodcutting Skill:
+* Increases the axes block break speed
+### Mining Skill:
+* Increases the pickaxes block break speed
+### Farming Skill:
+* Gain a chance to get more yield from certain crops
 
 * 2 Crafting Skills:
  - Blacksmithing Skill:
