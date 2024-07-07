@@ -1,6 +1,10 @@
 This datapack adds a skill system to encourage players to specialize in a single field rather than be able to do everything competently. This datapack adds 8 distinct skills and some associated crafting and gameplay mechanics:
 
-* 2 Melee Weapon Skills which allow you to gain more attack power and speed each level:
- - Axe Skill
- - Swordsmanship Skill
+* 2 Melee Weapon Skills:
+ - Axe Skill : Gain more attack speed and power for axes.
+ - Swordsmanship Skill : Gain more attack speed and power for swords.
 
+* Archery Skill:
+ - Replaces the default bow with two new bow types, Longbow and Shortbow.
+  - Shortbow: Low arrow velocity. Higher accuracy floor but doesn't scale as well as the Longbow with the player's level.
+  - Longbow: High arrow velocity. Suffers from very low accuracy when the user is low level, but surpasses the Shortbow's accuracy when the user is high level.
