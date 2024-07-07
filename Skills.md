@@ -2,7 +2,7 @@ This datapack adds a skill system to encourage players to specialize in a single
 
 # Melee Weapon Skills:
 * Axe Skill: 
-    Gain more attack speed and power for axes.
+\* == Gain more attack speed and power for axes.
 - Swordsmanship Skill
 Gain more attack speed and power for swords.
 
