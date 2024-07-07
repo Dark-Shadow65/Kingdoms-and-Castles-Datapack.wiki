@@ -36,7 +36,7 @@ This datapack adds a skill system to encourage players to specialize in a single
 * Tools get bonuses based on the blacksmith's skill.
 * Adds a tool sharpness mechanic, where if tools aren't maintained they will not function properly.
 * Adds new weapon types.
-## Culinary Skill:
+### Culinary Skill:
 * Adds a millstone to process wheat into oats or flour.
 * Adds various food ingredients for later expansion of this system.
 * Certain more complex foods will gain a bonus based on the cook's skill.
