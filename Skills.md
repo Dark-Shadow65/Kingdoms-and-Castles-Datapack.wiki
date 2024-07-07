@@ -1,8 +1,8 @@
 This datapack adds a skill system to encourage players to specialize in a single field rather than be able to do everything competently. This datapack adds 8 distinct skills and some associated crafting and gameplay mechanics:
 
 * 2 Melee Weapon Skills:
- - Axe Skill
-  -> Gain more attack speed and power for axes.
+ \- Axe Skill
+  \-> Gain more attack speed and power for axes.
  - Swordsmanship Skill
   -> Gain more attack speed and power for swords.
 
