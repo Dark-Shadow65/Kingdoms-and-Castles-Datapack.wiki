@@ -29,15 +29,15 @@ This datapack adds a skill system to encourage players to specialize in a single
 ### Farming Skill:
 * Gain a chance to get more yield from certain crops
 
-* 2 Crafting Skills:
- - Blacksmithing Skill:
-  -> Changes how all metal items are crafted, now using the smithing table.
-  -> Ore now needs to be smelted in a blast furnace, and yields only nuggets.
-  -> Tools get bonuses based on the blacksmith's skill.
-  -> Adds a tool sharpness mechanic, where if tools aren't maintained they will not function properly.
-  -> Adds new weapon types.
- - Culinary Skill:
-  -> Adds a millstone to process wheat into oats or flour.
-  -> Adds various food ingredients for later expansion of this system.
-  -> Certain more complex foods will gain a bonus based on the cook's skill.
-  -> Reworks most default food items lowering nutrition and saturation to encourage eating more complex foods.
+## Crafting Skills:
+### Blacksmithing Skill:
+* Changes how all metal items are crafted, now using the smithing table.
+* Ore now needs to be smelted in a blast furnace, and yields only nuggets.
+* Tools get bonuses based on the blacksmith's skill.
+* Adds a tool sharpness mechanic, where if tools aren't maintained they will not function properly.
+* Adds new weapon types.
+## Culinary Skill:
+* Adds a millstone to process wheat into oats or flour.
+* Adds various food ingredients for later expansion of this system.
+* Certain more complex foods will gain a bonus based on the cook's skill.
+* Reworks most default food items lowering nutrition and saturation to encourage eating more complex foods.
